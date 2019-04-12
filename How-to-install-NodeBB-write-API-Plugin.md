@@ -1,5 +1,5 @@
 
-### Installing nodebb write api
+### Installing NodeBB write API
 
 - Go to the ACP (Admin Control Panel) of nodebb
 
