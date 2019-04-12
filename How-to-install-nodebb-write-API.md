@@ -1,4 +1,4 @@
-# Manual to install nodebb write API and get master token from it
+### Installing nodebb write api
 
 Go to the admin panel of nodebb
 
@@ -15,6 +15,8 @@ Then go to `Installed Plugins` and activate this API
 After activating a pop up about `rebuilding and restart nodebb` will be shown
 click on it otherwise, you can also do it manually if the pop up doesn't show from the `rebuild` 
 icon shown at the top right corner of the page.
+
+### Getting Master Token
 
 After this go to the `Plugins` tab and click on `Write API` from the drop-down list.
 
