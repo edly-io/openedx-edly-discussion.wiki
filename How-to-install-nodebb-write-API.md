@@ -2,7 +2,7 @@
 
 Go to the admin panel of nodebb
 
-Click on the `Extend` tab and click on `plugins` shown in the drop-down list.
+Click on the `Extend` tab then click on `plugins` shown in the drop-down list.
 
 Click on  `Find Plugins` button.
 
