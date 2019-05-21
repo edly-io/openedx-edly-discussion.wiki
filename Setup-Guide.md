@@ -7,7 +7,7 @@
 You can either use `opendx-devstack` and apply all configurations yourself or you can simple use the pre-configured `openedx-nodebb-devstack`.
 
   **Using openedx-devstack**
-  * Configure your fresh edx devstack instance using [Readme](https://github.com/edx/devstack) of openedx_edly_discussion.
+  * Configure your fresh edx devstack instance using [Readme](https://github.com/edly-io/openedx-edly-discussion) of openedx_edly_discussion.
   * Generate a master token for API access of NodeBB using this [link](https://github.com/edly-io/openedx-edly-discussion/wiki/Generating-Master-Token).
   * Follow the [Installation guide steps](https://github.com/edly-io/nodebb-plugin-openedx-discussion/blob/master/README.md) of `nodebb-plugin-openedx-discussion` to integrate `nodebb-plugin-openedx-discussion` plugin in your NodeBB instance.
 
