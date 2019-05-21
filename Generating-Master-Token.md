@@ -1,4 +1,8 @@
-- Install and activate `NodeBB Write API Plugin` from Admin Control Panel (ACP) of NodeBB
+- Log in as an admin and navigate to Admin Control panel (ACP) of NodeBB.
+
+- Move to the install plugins from Plugin tab.
+
+- Install and activate `NodeBB Write API Plugin`
 
 - Rebuild and restart NodeBB
 
