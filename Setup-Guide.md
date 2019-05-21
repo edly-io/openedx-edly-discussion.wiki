@@ -11,4 +11,4 @@
 ### Enable Discussion in a Course:
   - Open your desired course from studio
   - Go to the Advance Settings from Settings tab of the Course
-  - Add "openedx_edly_discussion" to the Advance module list and save it.
+  - Add `"openedx_edly_discussion"` to the Advance module list and save it.
