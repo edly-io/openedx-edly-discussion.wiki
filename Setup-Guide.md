@@ -9,6 +9,6 @@
   3. Follow the [Installation guide steps](https://github.com/edly-io/nodebb-plugin-openedx-discussion/blob/master/README.md) of nodebb-plugin-openedx-discussion to integrate nodebb-plugin-openedx-discussion plugin in your NodeBB instance.
 
 ### Enable Discussion in a Course:
-  - Open a course from studio
+  - Open your desired course from studio
   - Go to the Advance Settings from Settings tab of the Course
-  - Add  to the Advance module list and save it.
+  - Add "openedx_edly_discussion" to the Advance module list and save it.
