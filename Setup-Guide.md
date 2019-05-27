@@ -1,4 +1,3 @@
-# Setup
 ## Prerequisites
   * Open EdX (hawthorn or later) instance. ([Installation link](https://github.com/edx/devstack))
   * NodeBB (v1.10.x or above) instance. ([Installation link](https://docs.nodebb.org/installing/os/ubuntu/))
