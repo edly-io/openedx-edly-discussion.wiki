@@ -11,7 +11,7 @@ is installed at NodeBB side to complete all the workflow.
 - Running NodeBB instance
 
 ## Contributors
-* [Muhammad Zeeshan] (https://github.com/zee-pk)
+* Muhammad Zeeshan (https://github.com/zee-pk)
 * [Osama Arshad] (https://github.com/asamolion)
 * [Danial Malik] (https://github.com/danialmalik)
 * [Hamza Farooq] (https://github.com/HamzaIbnFarooq)
