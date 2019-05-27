@@ -6,10 +6,6 @@ Whenever a new user is created on edx side, the same user is created on NodeBB s
 This plugin works with the coordination of another plugin named nodebb-plugin-openedx-discussion which 
 is installed at NodeBB side to complete all the workflow.
 
-## Pre-requisites
-- Running openedx instnace
-- Running NodeBB instance
-
 ## Contributors
 * [Muhammad Zeeshan](https://github.com/zee-pk)
 * [Osama Arshad](https://github.com/asamolion)
