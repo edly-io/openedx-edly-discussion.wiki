@@ -11,10 +11,10 @@ is installed at NodeBB side to complete all the workflow.
 - Running NodeBB instance
 
 ## Contributors
-* [Danial Malik](https://github.com/danialmalik)
-* [Hamza Farooq](https://github.com/HamzaIbnFarooq)
-* [Hassan Tariq](https://github.com/imhassantariq)
-* [Muhammad Umar Khan](https://github.com/mumarkhan999)
-* [Muhammad Zeeshan](https://github.com/zee-pk)
-* [Osama Arshad](https://github.com/asamolion)
-* [Tehreem Sadat](https://github.com/tehreem-sadat)
+* [Muhammad Zeeshan] (https://github.com/zee-pk)
+* [Osama Arshad] (https://github.com/asamolion)
+* [Danial Malik] (https://github.com/danialmalik)
+* [Hamza Farooq] (https://github.com/HamzaIbnFarooq)
+* [Muhammad Umar Khan] (https://github.com/mumarkhan999)
+* [Tehreem Sadat] (https://github.com/tehreem-sadat)
+* [Hassan Tariq] (https://github.com/imhassantariq)
