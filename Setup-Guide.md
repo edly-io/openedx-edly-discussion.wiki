@@ -21,6 +21,9 @@ Run following shell commands from devstack directory.
 ```sh
 $ make lms-shell
 $ ./manage.py lms sync_course_enrollments_with_nodebb
+$ exit
+
+$ docker-compose restart lms
 ```
 
 
