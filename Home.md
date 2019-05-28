@@ -9,6 +9,7 @@ is installed at NodeBB side to complete all the workflow.
 * Provides a fully functional embed view of NodeBB.  
 * Synchronization of Open EdX with NodeBB to keep the discussion experience seamless. 
   *  Whenever a new user is created on EdX side, the same user is created on NodeBB side and the same goes for the courses i.e. whenever a new course is created a new category is created on NodeBB side to maintain all workflow.
+  * It also provide a Django management command to sync already created users and courses of edX with NodeBB.
 * Session sharing and JWT Authentication is maintained.
 * Privileges are managed using NodeBB groups.
   *  Course related discussions are only accessible to the enrolled users of that course.
