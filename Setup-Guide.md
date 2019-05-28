@@ -17,7 +17,7 @@ You can either use `opendx-devstack` and apply all configurations yourself or yo
  * Just follow this [link](https://github.com/edly-io/openedx-nodebb-devstack/wiki/Setup-Guide) and you are  done.
 
 ### Sync already created users and courses of EdX with NodeBB 
-Run following shell commands from devstack directory
+Run following shell commands from devstack directory.
 ```sh
 $ make lms-shell
 $ ./manage.py lms sync_course_enrollments_with_nodebb
