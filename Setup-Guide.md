@@ -3,6 +3,7 @@
   * NodeBB (v1.10.x or above) instance. ([Installation link](https://docs.nodebb.org/installing/os/ubuntu/))
 
 ## Steps
+### Devstack Setup
 You can either use `opendx-devstack` and apply all configurations yourself or you can simple use the pre-configured `openedx-nodebb-devstack`.
 
   **Using openedx-devstack**
@@ -12,6 +13,14 @@ You can either use `opendx-devstack` and apply all configurations yourself or yo
 
  **Using openedx-nodebb-devstack**
  * Just follow this [link](https://github.com/edly-io/openedx-nodebb-devstack/wiki/Setup-Guide) and you are  done.
+
+
+### Sync already created users and courses of EdX with NodeBB
+```sh
+$ make lms-shell
+$ ./manage.py lms sync_course_enrollments_with_nodebb
+```
+
 
 ## Enable Discussion in a Course:
   - Open your desired course from studio
