@@ -65,7 +65,7 @@ After that restart `lms` and `studio`
 To enable the `Edly Discussion` tab in course, you add the "openedx_edly_discussion" key to the Advanced Module List
 on the Advanced Settings page of your course from studio.
 
-### Manual Way
+## Manual Way
 
 Clone this repo into `openedx_edly_discussion` folder using the given command
 
