@@ -20,7 +20,6 @@ openedx-edly-discussion supports:
 * Open edX (hawthorn or later)
 * NodeBB (v1.10.x or above)
 * nodebb-plugin-openedx-discussion (v0.1.0 or newer)
----
 
 
 ## How To Contribute
@@ -37,3 +36,4 @@ To contribute, please make a pull request in this repositry on Github: [openedx-
 * [Muhammad Umar Khan](https://github.com/mumarkhan999)
 * [Tehreem Sadat](https://github.com/tehreem-sadat)
 * [Hassan Tariq](https://github.com/imhassantariq)
+---
