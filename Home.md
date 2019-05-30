@@ -13,6 +13,15 @@ It's a Django plugin available for Open edX to use NodeBB discussion forum as it
 * User privileges are managed using NodeBB groups.
   *  Course related discussions are only accessible to the enrolled users of the course.
 
+## Compatibility
+
+openedx-edly-discussion supports:
+
+* Open edX (hawthorn or later)
+* NodeBB (v1.10.x or above)
+* nodebb-plugin-openedx-discussion (v0.1.0 or newer)
+---
+
 
 ## How To Contribute
 
