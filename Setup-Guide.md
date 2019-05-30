@@ -1,5 +1,5 @@
 ## Prerequisites
-  * Open EdX (hawthorn or later) instance. ([Installation link](https://github.com/edx/devstack))
+  * Open edX (hawthorn or later) instance. ([Installation link](https://github.com/edx/devstack))
   * NodeBB (v1.10.x or above) instance. ([Installation link](https://docs.nodebb.org/installing/os/ubuntu/))
 
 
@@ -9,14 +9,14 @@
 You can either use `opendx-devstack` and apply all configurations yourself or you can simple use the pre-configured `openedx-nodebb-devstack`.
 
   **Using openedx-devstack**
-  * Configure your fresh edx devstack instance using [Readme](https://github.com/edly-io/openedx-edly-discussion) of openedx_edly_discussion.
+  * Configure your fresh edX devstack instance using [Readme](https://github.com/edly-io/openedx-edly-discussion) of openedx_edly_discussion.
   * Generate a master token for API access of NodeBB using this [link](https://github.com/edly-io/openedx-edly-discussion/wiki/Generating-Master-Token).
   * Follow the [Installation guide steps](https://github.com/edly-io/nodebb-plugin-openedx-discussion/blob/master/README.md) of `nodebb-plugin-openedx-discussion` to integrate `nodebb-plugin-openedx-discussion` plugin in your NodeBB instance.
 
  **Using openedx-nodebb-devstack**
  * Just follow this [link](https://github.com/edly-io/openedx-nodebb-devstack/wiki/Setup-Guide) and you are  done.
 
-### Sync already created users and courses of EdX with NodeBB 
+### Sync already created users and courses of edX with NodeBB 
 Run following shell commands from devstack directory.
 ```sh
 $ make lms-shell
