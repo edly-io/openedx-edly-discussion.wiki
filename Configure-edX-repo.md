@@ -185,7 +185,7 @@ entry_points={
 
 ---
 
-After this change, update the `version number` to the next version (written in the same file) for example if it is `0.11` change it to `0.12`.
+After this change, update the `version number` (written in the same file) to the next version  for example if it is `0.11` change it to `0.12`.
 
 Now go to lms-shell and your directory path should look like this:
 
