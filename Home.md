@@ -1,14 +1,13 @@
 ## Overview
 
-It's a Django plugin available for Open edX to use NodeBB discussion forum as its own discussion app. This plugin works along with NodeBB plugin i.e.  nodebb-plugin-openedx-discussion.
-
+Openedx-edly-discussion is an open source Django plugin available for Open edX to use the NodeBB discussion forum as its own discussion app. This plugin works along with the NodeBB plugin i.e. nodebb-plugin-openedx-discussion.
 
 ## Features
 
-* Provides a fully functional embed view of NodeBB as course discussions in edX.  
+* Provides a fully functional embedded view of NodeBB in the course discussions tab in your Open edX instance.  
 * Synchronization of Open edX with NodeBB to keep the discussion experience seamless. 
-  *  Whenever a new user is created in edX application, the same user is also created in NodeBB application and the same goes for the courses i.e. whenever a new course is created, a corresponding category is created in NodeBB application to contain all of the course discussions in one place.
-  * It also provide a Django management command to sync existing users and courses of edX with NodeBB.
+  *  Whenever a new user is created in Open edX application, the same user is also created in the NodeBB application and the same goes for the courses i.e. whenever a new course is created, a corresponding category is created in the NodeBB application to contain all of the course discussions in one place.
+  * It also provides a Django management command to sync existing users and courses of Open edX with NodeBB.
 * Session sharing is handled using JWT authentication.
 * User privileges are managed using NodeBB groups.
   *  Course related discussions are only accessible to the enrolled users of the course.
