@@ -1,4 +1,4 @@
-## Automated Way
+## Automated method
 
 Just navigate to your `lms-shell`
 and run the following command in the `edx-platform` directory
@@ -65,7 +65,7 @@ After that restart `lms` and `studio`
 To enable the `Edly Discussion` tab in course, you add the "openedx_edly_discussion" key to the Advanced Module List
 on the Advanced Settings page of your course from studio.
 
-## Manual Way
+## Manual method
 
 Clone this repo into `openedx_edly_discussion` folder using the given command
 
@@ -134,9 +134,9 @@ EDLY_DISCUSSION_SECRETS = AUTH_TOKENS.get("EDLY_DISCUSSION_SECRETS", {})
 EDLY_DISCUSSION_SETTINGS = ENV_TOKENS.get("EDLY_DISCUSSION_SETTINGS", None)
 ```
 
-**Note:** If you are using edx release `ironwood` then instead of making changes in `aws.py`
+**Note:** If you are using edx release `Ironwood` then instead of making changes in `aws.py`
 make these changes in `lms/envs/production.py` and `cms/evns/production.py` as `aws.py` file has been
-depricated in `ironwood` edx release.
+deprecated in `ironwood` Open edx release.
 
 ---
 
@@ -185,7 +185,9 @@ entry_points={
 
 ---
 
-After that change the `version number` which is available in the same file for example if it is `0.11` change it to `0.12` and then go to `lms-shell` and your directory path should be like this
+After this change, update the `version number` to the next version (written in the same file) for example if it is `0.11` change it to `0.12`.
+
+Now go to lms-shell and your directory path should look like this:
 
 `/edx/app/edxapp/edx-platform#`
 
