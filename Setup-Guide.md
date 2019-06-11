@@ -6,10 +6,10 @@
 ## Steps
 
 ### Devstack Setup
-You can either use `opendx-devstack` and apply all configurations yourself or you can simple use the pre-configured `openedx-nodebb-devstack`.
+You can either use `opendx-devstack` and apply all configurations yourself or you can simply use the pre-configured `openedx-nodebb-devstack`.
 
   **Using openedx-devstack**
-  * Configure your fresh edX devstack instance using [Readme](https://github.com/edly-io/openedx-edly-discussion) of openedx_edly_discussion.
+  * Configure your fresh edX devstack instance using [configure edX repo](https://github.com/edly-io/openedx-edly-discussion/wiki/Configure-edX-repo) of openedx_edly_discussion wiki.
   * Generate a master token for API access of NodeBB using this [link](https://github.com/edly-io/openedx-edly-discussion/wiki/Generating-Master-Token).
   * Follow the [Installation guide steps](https://github.com/edly-io/nodebb-plugin-openedx-discussion/blob/master/README.md) of `nodebb-plugin-openedx-discussion` to integrate `nodebb-plugin-openedx-discussion` plugin in your NodeBB instance.
 
@@ -28,6 +28,6 @@ $ docker-compose restart lms
 
 
 ## Enable Discussion in a Course:
-  - Open your desired course from studio
-  - Go to the Advance Settings from Settings tab of the Course
+  - Open your desired course from Studio.
+  - Go to Advanced Settings from the Settings tab of the Course.
   - Add `"openedx_edly_discussion"` to the Advance module list and save it.
