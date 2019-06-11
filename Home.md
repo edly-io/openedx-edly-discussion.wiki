@@ -20,6 +20,8 @@ openedx-edly-discussion supports:
 * NodeBB (v1.10.x or above)
 * nodebb-plugin-openedx-discussion (v0.1.0 or newer)
 
+**Note:** For other releases of Open edX, please visit this [link](https://github.com/edly-io/openedx-edly-discussion/wiki/Supported-versions)
+
 
 ## How To Contribute
 
