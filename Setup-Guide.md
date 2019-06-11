@@ -1,7 +1,8 @@
 ## Prerequisites
-  * Open edX (hawthorn or later) instance. ([Installation link](https://github.com/edx/devstack))
+  * Open edX (Hawthorn or Ironwood) instance.([Installation link](https://github.com/edx/devstack))
   * NodeBB (v1.10.x or above) instance. ([Installation link](https://docs.nodebb.org/installing/os/ubuntu/))
-
+ 
+**Note:** For other releases of Open edX, please visit this [link](https://github.com/edly-io/openedx-edly-discussion/wiki/Supported-versions)
 
 ## Steps
 
