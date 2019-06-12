@@ -25,7 +25,7 @@ openedx-edly-discussion supports:
 
 ## How To Contribute
 
-To contribute, please make a pull request in this repositry on Github: [openedx-edly-discussion](https://github.com/edly-io/openedx-edly-discussion). If you have any questions or issues, please feel free to create an [issue](https://github.com/edly-io/openedx-edly-discussion).
+To contribute, please make a pull request in this repositry on Github: [openedx-edly-discussion](https://github.com/edly-io/openedx-edly-discussion/pulls). If you have any questions or issues, please feel free to create an [issue](https://github.com/edly-io/openedx-edly-discussion/issues).
 
 
 ## Contributors
