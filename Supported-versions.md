@@ -1,1 +1,1 @@
-There are no versions.
+There are no updates.
