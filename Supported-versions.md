@@ -1,1 +1,1 @@
-There are no updates.
+Currently, there are no other supported versions.
