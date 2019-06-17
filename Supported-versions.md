@@ -1,1 +1,1 @@
-Currently, there are no other supported versions.
+There are no other supported versions.
